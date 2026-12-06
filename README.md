@@ -25,3 +25,24 @@ python traffic_agent.py
 # Run the Interactive Multi-Lane GUI
 python traffic_gui_agent.py
 ```
+
+## 📸 Output Screenshots & Results
+
+### 1. Command-Line Interface (CLI) Simulation
+The agent first scans incoming sensor feeds to automatically detect the active number of intersection lanes before running the Sense–Think–Act utility optimization loop.
+![CLI Output](screenshots/1_cli_output.png)
+
+### 2. Multi-Lane Dynamic Signal Optimization (GUI)
+The desktop interface dynamically generates signal cards for the detected lanes, calculates real-time utility scores based on vehicle density and waiting time, and allocates green-light durations fairly to prevent starvation.
+![GUI Multi-Lane Overview](screenshots/2_gui_multilane.png)
+![GUI Cycle 1](screenshots/3_gui_multilane_cycle1.png)
+![GUI Cycle 2](screenshots/4_gui_multilane_cycle2.png)
+![GUI Cycle 3](screenshots/5_gui_multilane_cycle3.png)
+
+### 3. Emergency Vehicle Priority Override
+When an ambulance or emergency vehicle is detected in any lane, the utility score spikes immediately, overriding normal cycles to grant an instant green signal.
+![GUI Emergency Overview](screenshots/6_gui_emergency.png)
+![GUI Emergency Cycle 1](screenshots/7_gui_emergency_cycle1.png)
+![GUI Emergency Cycle 2](screenshots/8_gui_emergency_cycle2.png)
+![GUI Emergency Cycle 3](screenshots/9_gui_emergency_cycle3.png)
+
