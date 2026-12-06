@@ -4,7 +4,6 @@ A software-based **Utility-Based & Model-Based Intelligent AI Agent** developed 
 
 🌐 **Live Interactive Web App:** [https://smart-traffic-ai-agent.streamlit.app/](https://smart-traffic-ai-agent.streamlit.app/)
 
-
 ## Key Features
 - **Autonomous Topology Discovery (Perception):** Scans incoming sensor/camera feeds at startup to auto-detect the exact number of lanes ($N$ lanes) without hardcoded junction layouts.
 - **Utility-Based Decision Making:** Calculates real-time priority scores across all detected lanes using:
